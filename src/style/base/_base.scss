@@ -129,3 +129,13 @@ nav{
 .navbar-toggler:hover{
   color: aqua;
 }
+
+// Use more of the width on large monitors, capped for readability
+.container {
+  @media (min-width: 1600px) {
+    max-width: 1400px;
+  }
+  @include respond(big-desktop) {   // 1800px and wider
+    max-width: 1560px;
+  }
+}
